@@ -1,6 +1,9 @@
 #include <string.h>
 #include <stdbool.h>
 
+#ifndef BUGGY_ROVER_H
+#define BUGGY_ROVER_H
+
 #define LAYOUT_SIZE 200
 #define SEQUENCE_SIZE 10000
 
@@ -156,3 +159,4 @@ int calculate_min_changes(const RoverMemory* memory) {
     return changes;
 }
 
+#endif // BUGGY_ROVER_H
